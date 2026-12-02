@@ -17,7 +17,7 @@ Learning Data Analytics, Machine Learning, and exploring the rapidly evolving wo
 
 🔗 **Repository:** https://github.com/MAHIMAK27/ILI-Prediction
 
-
+🔗 **Activity:** https://codingclubactivitysvit-page1.streamlit.app 
 
 👯 Collaborated on:
 - Curominds
