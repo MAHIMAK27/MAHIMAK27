@@ -15,7 +15,7 @@ Learning Data Analytics, Machine Learning, and exploring the rapidly evolving wo
 
 > Leveraging **Large Language Models (LLMs)**, **Geospatial Datasets**, and **Predictive Analytics** to enhance disease surveillance, identify emerging trends, and improve influenza outbreak forecasting.
 
-🔗 **Repository:** https://github.com/MAHIMAK27/ILI-Prediction
+🔗 **Repository:** https://kriya-krama-ai-ha7py.streamlit.app/
 
 🔗 **Activity:** https://codingclubactivitysvit-page1.streamlit.app 
 
