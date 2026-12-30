@@ -15,9 +15,25 @@ Learning Data Analytics, Machine Learning, and exploring the rapidly evolving wo
 
 > Leveraging **Large Language Models (LLMs)**, **Geospatial Datasets**, and **Predictive Analytics** to enhance disease surveillance, identify emerging trends, and improve influenza outbreak forecasting.
 
-🔗 **Repository:** https://kriya-krama-ai-ha7py.streamlit.app/
-https://reelvoiceo-instaa010.streamlit.app/
-https://lumora-pearl-theta.vercel.app
+## 🚀 Featured Projects | Built with Purpose, Powered by Innovation
+
+Explore some of my hands-on projects where I combine software development, AI, and problem-solving to build practical solutions.
+
+| Project | Description | Live Demo |
+|---|---|---|
+| 🧠 **Kriya Krama AI** | An AI-powered application designed to deliver intelligent, practical solutions. | [🚀 Try Live](https://kriya-krama-ai-ha7py.streamlit.app/) |
+| 🎬 **ReelVoiceo** | An AI-powered multilingual video dubbing and voiceover platform for content creators. | [🚀 Try Live](https://reelvoiceo-instaa010.streamlit.app/) |
+| 🎓 **Lumora** | A voice-based AI learning platform that makes learning interactive and accessible across languages, powered by Sarvam AI. | [🚀 Try Live](https://lumora-pearl-theta.vercel.app/) |
+
+### 💡 Don't Just Explore My Code — Experience My Work!
+
+I believe in learning by building. Each project represents my curiosity, technical growth, and passion for creating technology that solves real-world problems.
+
+**Recruiters, developers & fellow innovators:**  
+Feel free to explore the live applications, experiment with their features, and share your feedback!
+
+⭐ If something interests you, don't forget to star the repository!
+
 
 🔗 **Activity:** https://codingclubactivitysvit-page1.streamlit.app 
 
